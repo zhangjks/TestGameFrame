@@ -1,0 +1,2 @@
+D:\tools\wmingw\w64devkit\bin\ar.exe qc libice_framework.a CMakeFiles/ice_framework.dir/framework/core/actor_scheduler.cpp.obj CMakeFiles/ice_framework.dir/framework/core/framework.cpp.obj
+D:\tools\wmingw\w64devkit\bin\ranlib.exe libice_framework.a

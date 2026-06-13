@@ -1,0 +1,3 @@
+D:\tools\CMake\bin\cmake.exe -E rm -f CMakeFiles\game_server.dir/objects.a
+D:\tools\wmingw\w64devkit\bin\ar.exe qc CMakeFiles\game_server.dir/objects.a @CMakeFiles\game_server.dir\objects1.rsp
+D:\tools\wmingw\w64devkit\bin\g++.exe -Wl,--whole-archive CMakeFiles\game_server.dir/objects.a -Wl,--no-whole-archive -o game_server.exe -Wl,--out-implib,libgame_server.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles\game_server.dir\linklibs.rsp

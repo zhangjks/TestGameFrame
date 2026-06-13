@@ -1,0 +1,8 @@
+D:/project/test_project/build/CMakeFiles/ice_framework.dir
+D:/project/test_project/build/CMakeFiles/user_linker.dir
+D:/project/test_project/build/CMakeFiles/login_center.dir
+D:/project/test_project/build/CMakeFiles/ds_player.dir
+D:/project/test_project/build/CMakeFiles/debug_client.dir
+D:/project/test_project/build/CMakeFiles/game_server.dir
+D:/project/test_project/build/CMakeFiles/edit_cache.dir
+D:/project/test_project/build/CMakeFiles/rebuild_cache.dir

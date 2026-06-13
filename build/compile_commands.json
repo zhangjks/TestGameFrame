@@ -1,0 +1,37 @@
+[
+{
+  "directory": "D:/project/test_project/build",
+  "command": "D:\\tools\\wmingw\\w64devkit\\bin\\g++.exe  @CMakeFiles/ice_framework.dir/includes_CXX.rsp -std=gnu++17 -o CMakeFiles\\ice_framework.dir\\framework\\core\\actor_scheduler.cpp.obj -c D:\\project\\test_project\\framework\\core\\actor_scheduler.cpp",
+  "file": "D:/project/test_project/framework/core/actor_scheduler.cpp"
+},
+{
+  "directory": "D:/project/test_project/build",
+  "command": "D:\\tools\\wmingw\\w64devkit\\bin\\g++.exe  @CMakeFiles/ice_framework.dir/includes_CXX.rsp -std=gnu++17 -o CMakeFiles\\ice_framework.dir\\framework\\core\\framework.cpp.obj -c D:\\project\\test_project\\framework\\core\\framework.cpp",
+  "file": "D:/project/test_project/framework/core/framework.cpp"
+},
+{
+  "directory": "D:/project/test_project/build",
+  "command": "D:\\tools\\wmingw\\w64devkit\\bin\\g++.exe  @CMakeFiles/user_linker.dir/includes_CXX.rsp -std=gnu++17 -o CMakeFiles\\user_linker.dir\\services\\user_linker\\main.cpp.obj -c D:\\project\\test_project\\services\\user_linker\\main.cpp",
+  "file": "D:/project/test_project/services/user_linker/main.cpp"
+},
+{
+  "directory": "D:/project/test_project/build",
+  "command": "D:\\tools\\wmingw\\w64devkit\\bin\\g++.exe  @CMakeFiles/login_center.dir/includes_CXX.rsp -std=gnu++17 -o CMakeFiles\\login_center.dir\\services\\login_center\\main.cpp.obj -c D:\\project\\test_project\\services\\login_center\\main.cpp",
+  "file": "D:/project/test_project/services/login_center/main.cpp"
+},
+{
+  "directory": "D:/project/test_project/build",
+  "command": "D:\\tools\\wmingw\\w64devkit\\bin\\g++.exe  @CMakeFiles/ds_player.dir/includes_CXX.rsp -std=gnu++17 -o CMakeFiles\\ds_player.dir\\services\\ds_player\\main.cpp.obj -c D:\\project\\test_project\\services\\ds_player\\main.cpp",
+  "file": "D:/project/test_project/services/ds_player/main.cpp"
+},
+{
+  "directory": "D:/project/test_project/build",
+  "command": "D:\\tools\\wmingw\\w64devkit\\bin\\g++.exe  @CMakeFiles/debug_client.dir/includes_CXX.rsp -std=gnu++17 -o CMakeFiles\\debug_client.dir\\services\\debug_client\\main.cpp.obj -c D:\\project\\test_project\\services\\debug_client\\main.cpp",
+  "file": "D:/project/test_project/services/debug_client/main.cpp"
+},
+{
+  "directory": "D:/project/test_project/build",
+  "command": "D:\\tools\\wmingw\\w64devkit\\bin\\g++.exe  @CMakeFiles/game_server.dir/includes_CXX.rsp -std=gnu++17 -o CMakeFiles\\game_server.dir\\services\\game_server\\main.cpp.obj -c D:\\project\\test_project\\services\\game_server\\main.cpp",
+  "file": "D:/project/test_project/services/game_server/main.cpp"
+}
+]

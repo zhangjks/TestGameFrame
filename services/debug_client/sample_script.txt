@@ -1,0 +1,11 @@
+# 压力测试命令脚本
+# 每行格式: cmd json_params
+# 模拟一个玩家的典型操作序列
+
+upgrade_building {"building_id":1,"level":5}
+train_soldier {"type":1,"count":100}
+train_soldier {"type":2,"count":50}
+claim_reward {"reward_id":1001}
+upgrade_building {"building_id":2,"level":3}
+march_troops {"target":[500,300],"troops":[1,2,3]}
+claim_reward {"reward_id":1002}
